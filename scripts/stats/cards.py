@@ -75,7 +75,7 @@ def heatmap():
     return svg(W,182,head+b+foot)
 
 FF=""
-langs=[l for l in D['languages'] if l[0] not in ('HTML','CSS','Jupyter Notebook','Slint')][:5]; tot=sum(l[1] for l in langs)
+langs=[l for l in D['languages'] if l[0] not in ('HTML','CSS','Jupyter Notebook','Slint','Dockerfile','PowerShell','Shell','Makefile','Batchfile')][:5]; tot=sum(l[1] for l in langs)
 FLAME=lambda x,y,s=1:f'<g transform="translate({x:.1f},{y}) scale({s})"><path class="fl" d="M18 52C6 52 0 43 0 34 0 22 9 16 10 4 18 10 22 18 21 26 25 22 27 18 27 14 33 20 36 28 36 34 36 44 29 52 18 52Z" fill="url(#fl)"/><path d="M18 52C12 52 9 47 9 42 9 36 14 33 15 26 19 30 22 35 22 39 24 37 25 35 25 33 28 36 28 40 28 43 28 48 24 52 18 52Z" fill="#fff3c4" opacity=".85"/></g>'
 # ---------- 3: arcade high scores ----------
 def arcade():
