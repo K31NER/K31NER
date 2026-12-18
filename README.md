@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=800&color=FF5FA2&center=true&vCenter=true&width=600&height=60&lines=%3E+whoami+--verbose;%3E+Backend+Developer+%7C+Python%2C+Go+%26+Rust;%3E+Systems+Engineering+Student;%3E+Building+AI-powered+systems...;%3E+sudo+make+coffee+%E2%98%95" alt="typing"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=800&color=FF5FA2&center=true&vCenter=true&width=600&height=60&lines=%3E+whoami+--verbose;%3E+Backend+Developer+%7C+Python%2C+Go+%26+Rust;%3E+Systems+Engineering+Student;%3E+Building+AI-powered+systems...;%3E+sudo+make+coffee" alt="typing"/>
 </p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/STATUS-ONLINE-ff5fa2?style=for-the-badge&labelColor=140620"/>
-<img src="https://img.shields.io/badge/LOCATION-COLOMBIA_🇨🇴-ffb35c?style=for-the-badge&labelColor=140620"/>
+<img src="https://img.shields.io/badge/LOCATION-COLOMBIA-ffb35c?style=for-the-badge&labelColor=140620"/>
 <img src="https://img.shields.io/badge/MODE-BUILDING-9b5de5?style=for-the-badge&labelColor=140620"/>
 </p>
 
@@ -51,6 +51,6 @@
 
 <img src="./assets/mission-passed.svg" width="100%" alt="mission passed! respect +"/>
 
-**⭐ From [K31NER](https://github.com/K31NER) — powered by coffee & curiosity**
+**From [K31NER](https://github.com/K31NER) — powered by coffee & curiosity**
 
 </div>
