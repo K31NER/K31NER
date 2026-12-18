@@ -39,13 +39,13 @@
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/keiner-zuniga-romero"><img src="https://img.shields.io/badge/LinkedIn-call-ff5fa2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=140620"/></a>
-<a href="https://instagram.com/keiner_zr"><img src="https://img.shields.io/badge/Instagram-follow-ff5fa2?style=for-the-badge&logo=instagram&logoColor=white&labelColor=140620"/></a>
-<a href="mailto:zunigaromerokeiner@gmail.com"><img src="https://img.shields.io/badge/Gmail-text-ff5fa2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=140620"/></a>
+<a href="https://linkedin.com/in/keiner-zuniga-romero"><img src="./assets/contact-linkedin.svg" width="31%" alt="LinkedIn"/></a>
+<a href="https://instagram.com/keiner_zr"><img src="./assets/contact-instagram.svg" width="31%" alt="Instagram"/></a>
+<a href="mailto:zunigaromerokeiner@gmail.com"><img src="./assets/contact-gmail.svg" width="31%" alt="Gmail"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=K31NER&label=visitors&color=ff5fa2&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=K31NER&label=VISITORS&color=9b5de5&style=for-the-badge" alt="visitors"/>
 
 <br/><br/>
 
