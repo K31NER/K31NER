@@ -104,6 +104,6 @@ def arcade():
 if __name__=='__main__':
     out=sys.argv[1] if len(sys.argv)>1 else '.'
     os.makedirs(out,exist_ok=True)
-    for n,f in (('arcade',arcade),('contributions',heatmap)):
+    for n,f in (('arcade',arcade),):
         open(os.path.join(out,f'{n}.svg'),'w',encoding='utf-8').write(f())
     print('ok')

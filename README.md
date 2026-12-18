@@ -35,10 +35,6 @@
 
 <br/><br/>
 
-<img src="./assets/stats/contributions.svg" width="100%" alt="Contributions in the last year"/>
-
-<br/><br/>
-
 <img src="./assets/title-contacts.svg" width="100%" alt="contacts"/>
 
 <br/><br/>
