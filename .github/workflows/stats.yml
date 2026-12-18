@@ -1,0 +1,34 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: "0 8 * * *"   # every day at 03:00 Colombia time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch stats and render cards
+        env:
+          # Optional: add a STATS_TOKEN secret (fine-grained PAT) to include private contributions
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          cd scripts/stats
+          python fetch.py
+          python cards.py ../../assets/stats
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats
+          git diff --cached --quiet || git commit -m "chore: update profile stats"
+          git push
