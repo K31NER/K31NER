@@ -15,21 +15,43 @@
 <img src="https://img.shields.io/badge/MODE-BUILDING-9b5de5?style=for-the-badge&labelColor=140620"/>
 </p>
 
+<p align="center">
 <img src="./assets/hero.svg" width="100%" alt="K31NER player card"/>
+</p>
 
-<img src="./assets/title-arsenal.svg" width="100%" alt="the arsenal"/><br/>
+<p align="center">
+<img src="./assets/title-arsenal.svg" width="100%" alt="the arsenal"/>
+</p>
+
+<p align="center">
 <img src="./assets/stack.svg" width="100%" alt="Tech stack: Python, Go, Rust, FastAPI, Django, PostgreSQL, MongoDB, Redis, Chroma, Meilisearch, Gemini, Ollama, MCP, Agno, OpenRouter, Hugging Face, scikit-learn, Airflow, Power BI, Docker, Google Cloud, Git, Dokploy, Playwright, n8n, pytest"/>
+</p>
 
-<img src="./assets/title-street-cred.svg" width="100%" alt="street cred"/><br/>
+<p align="center">
+<img src="./assets/title-street-cred.svg" width="100%" alt="street cred"/>
+</p>
+
+<p align="center">
 <img src="./assets/stats/arcade.svg" width="100%" alt="GitHub stats"/>
+</p>
 
-<img src="./assets/title-contacts.svg" width="100%" alt="contacts"/><br/>
+<p align="center">
+<img src="./assets/title-contacts.svg" width="100%" alt="contacts"/>
+</p>
+
+<p align="center">
 <a href="https://linkedin.com/in/keiner-zuniga-romero"><img src="./assets/contact-linkedin.svg" width="31%" alt="LinkedIn"/></a>
 <a href="https://instagram.com/keiner_zr"><img src="./assets/contact-instagram.svg" width="31%" alt="Instagram"/></a>
-<a href="mailto:zunigaromerokeiner@gmail.com"><img src="./assets/contact-gmail.svg" width="31%" alt="Gmail"/></a><br/>
-<img src="https://komarev.com/ghpvc/?username=K31NER&label=VISITORS&color=9b5de5&style=for-the-badge" alt="visitors"/>
+<a href="mailto:zunigaromerokeiner@gmail.com"><img src="./assets/contact-gmail.svg" width="31%" alt="Gmail"/></a>
+</p>
 
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=K31NER&label=VISITORS&color=9b5de5&style=for-the-badge" alt="visitors"/>
+</p>
+
+<p align="center">
 <img src="./assets/mission-passed.svg" width="100%" alt="mission passed! respect +"/>
+</p>
 
 **From [K31NER](https://github.com/K31NER) — powered by coffee & curiosity**
 
