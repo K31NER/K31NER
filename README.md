@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/k31ner_banner.gif" width="100%" alt="K31NER banner"/>
+<img src="./assets/k31ner_banner_v2.gif" width="80%" alt="K31NER banner"/>
 <sub>Banner art: Jazzin</sub>
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=800&color=00D4AA&center=true&vCenter=true&width=600&height=60&lines=%3E+whoami+--verbose;%3E+Backend+Developer+%7C+Python+%26+Go;%3E+Systems+Engineering+Student;%3E+Building+AI-powered+systems...;%3E+sudo+make+coffee+%E2%98%95)
