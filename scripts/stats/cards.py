@@ -78,6 +78,16 @@ FF=""
 langs=[l for l in D['languages'] if l[0] not in ('HTML','CSS','Jupyter Notebook','Slint','Dockerfile','PowerShell','Shell','Makefile','Batchfile')][:5]; tot=sum(l[1] for l in langs)
 FLAME=lambda x,y,s=1:f'<g transform="translate({x:.1f},{y}) scale({s})"><path class="fl" d="M18 52C6 52 0 43 0 34 0 22 9 16 10 4 18 10 22 18 21 26 25 22 27 18 27 14 33 20 36 28 36 34 36 44 29 52 18 52Z" fill="url(#fl)"/><path d="M18 52C12 52 9 47 9 42 9 36 14 33 15 26 19 30 22 35 22 39 24 37 25 35 25 33 28 36 28 40 28 43 28 48 24 52 18 52Z" fill="#fff3c4" opacity=".85"/></g>'
 # ---------- 3: arcade high scores ----------
+# Language logos (Simple Icons, CC0). Languages without a logo get a tile with their initial.
+ICONS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'lang_icons.json'),encoding='utf-8'))
+def lang_icon(name,color,x,y,s=16):
+    i=ICONS.get(name)
+    if i:
+        if name=='Go': x,y,s=x-1,y-1,s+3   # wide, short logo: enlarge it to match the others
+        return f'<svg x="{x}" y="{y}" width="{s}" height="{s}" viewBox="0 0 24 24"><path d="{i["path"]}" fill="{i["color"]}"/></svg>'
+    return (f'<rect x="{x}" y="{y}" width="{s}" height="{s}" rx="4" fill="{color or VIOLET}"/>'
+            f'<text x="{x+s/2}" y="{y+s*.74:.1f}" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="800" fill="#fff">{E(name[0].upper())}</text>')
+
 def arcade():
     W,H=846,300
     rows=[(D['total_last_year'],'CONTRIBUTIONS'),(D['commits_year'],'COMMITS'),(D['prs'],'PULL REQUESTS'),(D['repos'],'REPOS'),(D['longest_streak'],'BEST STREAK'),(D['issues'],'ISSUES'),(D['stars'],'STARS'),(D['current_streak'],'STREAK NOW')]
@@ -93,7 +103,7 @@ def arcade():
     b+=f'<path d="M585.41 58.76V52.0H590.68C593.12 52.0 594.21 51.11 594.21 49.31V33.02C594.21 31.19 593.02 30.27 590.68 30.27H578.33V58.76ZM587.14 46.52C587.14 46.56 587.10 46.59 587.07 46.59H585.41V35.71H587.07C587.10 35.71 587.14 35.74 587.14 35.78ZM604.72 46.52C604.72 46.56 604.68 46.59 604.65 46.59H603.05C603.02 46.59 602.98 46.56 602.98 46.52V35.78C602.98 35.74 603.02 35.71 603.05 35.71H604.65C604.68 35.71 604.72 35.74 604.72 35.78ZM608.25 52.0C610.60 52.0 611.79 51.11 611.79 49.31V33.02C611.79 31.19 610.60 30.27 608.25 30.27H599.45C597.10 30.27 595.91 31.19 595.91 33.02V49.31C595.91 51.11 597.10 52.0 599.45 52.0ZM637.43 52.0 640.96 30.27H634.13L632.32 42.48L630.59 30.27H623.55L621.78 42.48L619.98 30.27H612.71L616.24 52.0H625.12L626.92 41.12L628.69 52.0ZM650.68 38.80H648.95V35.78C648.95 35.74 648.99 35.71 649.02 35.71H650.62C650.65 35.71 650.68 35.74 650.68 35.78ZM654.22 52.0C656.57 52.0 657.76 51.11 657.76 49.31V45.23H650.68V46.52C650.68 46.56 650.65 46.59 650.62 46.59H649.02C648.99 46.59 648.95 46.56 648.95 46.52V43.87H657.76V33.02C657.76 31.19 656.57 30.27 654.22 30.27H645.42C643.07 30.27 641.88 31.19 641.88 33.02V49.31C641.88 51.11 643.07 52.0 645.42 52.0ZM675.33 52.0V42.92C675.33 41.86 674.76 41.29 673.57 41.12C674.72 40.98 675.30 40.40 675.30 39.35V33.02C675.30 31.19 674.15 30.27 671.80 30.27H659.46V52.0H666.53V43.29H668.19C668.23 43.29 668.26 43.33 668.26 43.36V52.0ZM668.26 38.91C668.26 38.94 668.23 38.97 668.19 38.97H666.53V35.71H668.19C668.23 35.71 668.26 35.74 668.26 35.78ZM685.40 43.87V38.43H676.59V43.87ZM699.00 52.0C701.34 52.0 702.53 51.11 702.53 49.31V30.27H695.46V46.52C695.46 46.56 695.43 46.59 695.39 46.59H693.80C693.76 46.59 693.73 46.56 693.73 46.52V30.27H686.66V49.31C686.66 51.11 687.85 52.0 690.19 52.0ZM711.27 58.76V52.0H716.54C718.99 52.0 720.08 51.11 720.08 49.31V33.02C720.08 31.19 718.89 30.27 716.54 30.27H704.20V58.76ZM713.01 46.52C713.01 46.56 712.97 46.59 712.94 46.59H711.27V35.71H712.94C712.97 35.71 713.01 35.74 713.01 35.78ZM734.12 52.0C736.47 52.0 737.66 51.11 737.66 49.31V41.12C737.66 39.31 736.47 38.43 734.12 38.43H728.92C728.89 38.43 728.85 38.4 728.85 38.36V35.78C728.85 35.74 728.89 35.71 728.92 35.71H730.52C730.55 35.71 730.58 35.74 730.58 35.78V37.04H737.66V33.02C737.66 31.19 736.47 30.27 734.12 30.27H725.31C722.97 30.27 721.78 31.19 721.78 33.02V41.12C721.78 42.95 722.97 43.87 725.31 43.87H730.52C730.55 43.87 730.58 43.90 730.58 43.94V46.52C730.58 46.56 730.55 46.59 730.52 46.59H728.92C728.89 46.59 728.85 46.56 728.85 46.52V45.23H721.78V49.31C721.78 51.11 722.97 52.0 725.31 52.0Z" fill="#fff" stroke="#140620" stroke-width="5" paint-order="stroke"/>'
     for i,(n,sz,c) in enumerate(langs):
         y=96+i*36; blocks=max(1,round(10*sz/langs[0][1]))
-        b+=f'<text x="500" y="{y}" font-family="{MONO}" font-size="13" font-weight="700" fill="#fff">{E(n.upper())}</text>'
+        b+=lang_icon(n,c,500,y-13)+f'<text x="524" y="{y}" font-family="{MONO}" font-size="13" font-weight="700" fill="#fff">{E(n.upper())}</text>'
         for j in range(10):
             b+=f'<rect class="f" style="animation-delay:{.3+i*.1+j*.05:.2f}s" x="{500+j*31}" y="{y+6}" width="27" height="12" fill="{cols[i%4] if j<blocks else "#1d0d33"}"/>'
     b+=f'<text class="blink" x="{W/2}" y="288" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{ORANGE}">INSERT COIN TO CONTINUE</text>'
