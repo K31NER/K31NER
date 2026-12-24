@@ -83,8 +83,10 @@ ICONS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'la
 def lang_icon(name,color,x,y,s=16):
     i=ICONS.get(name)
     if i:
+        parts=i.get('paths') or [[i['path'],i['color']]]   # multi-colour logos use "paths"
+        shapes=''.join(f'<path d="{d}" fill="{f}"/>' for d,f in parts)
         if name=='Go': x,y,s=x-1,y-1,s+3   # wide, short logo: enlarge it to match the others
-        return f'<svg x="{x}" y="{y}" width="{s}" height="{s}" viewBox="0 0 24 24"><path d="{i["path"]}" fill="{i["color"]}"/></svg>'
+        return f'<svg x="{x}" y="{y}" width="{s}" height="{s}" viewBox="0 0 24 24">{shapes}</svg>'
     return (f'<rect x="{x}" y="{y}" width="{s}" height="{s}" rx="4" fill="{color or VIOLET}"/>'
             f'<text x="{x+s/2}" y="{y+s*.74:.1f}" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="800" fill="#fff">{E(name[0].upper())}</text>')
 
